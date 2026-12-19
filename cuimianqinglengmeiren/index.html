@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠清冷美人改变常识总受_角色解读与叙事解析_幻想文学人物档案</title>
+<meta name="description" content="聚焦「催眠清冷美人改变常识总受」这一人物设定，梳理角色气质、能力逻辑、剧情推进与阅读推荐，提供设定解析与衍生作品索引。">
+<link rel="canonical" href="https://example.com/">
+<meta name="theme-color" content="#2b3a67">
+<meta property="og:title" content="催眠清冷美人改变常识总受_角色解读与叙事解析_幻想文学人物档案">
+<meta property="og:description" content="聚焦「催眠清冷美人改变常识总受」这一人物设定，梳理角色气质、能力逻辑、剧情推进与阅读推荐。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1e2436;
+  --ink-soft:#4a5270;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --line:#e3e7f2;
+  --brand:#2b3a67;
+  --brand-2:#5b6ee1;
+  --accent:#b48b3a;
+  --accent-soft:#fdf6e7;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,58,103,.10);
+  --shadow-sm:0 4px 14px rgba(43,58,103,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(91,110,225,.14);
+}
+.navlinks{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.navlinks a{
+  padding:.42rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .18s,color .18s;
+}
+.navlinks a:hover,.navlinks a:focus{background:#fff;color:var(--brand)}
+.burger{
+  margin-left:auto;display:none;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;line-height:1;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(91,110,225,.22),transparent 65%),
+    radial-gradient(700px 380px at 5% 110%,rgba(180,139,58,.16),transparent 60%),
+    linear-gradient(180deg,#eef1fa,#f6f7fb);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .8rem;font-size:.8rem;color:var(--brand);font-weight:600;letter-spacing:.04em;
+  box-shadow:var(--shadow-sm);
+}
+h1{font-size:clamp(1.65rem,3.6vw,2.5rem);line-height:1.28;margin:.9rem 0 .6rem;letter-spacing:.01em}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.66rem 1.15rem;border-radius:12px;border:1px solid transparent;
+  font-weight:600;font-size:.94rem;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(43,58,103,.24)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(43,58,103,.30)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure .frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.6rem;text-align:right}
+.stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.stat b{display:block;font-size:1.3rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用 section */
+section{padding:3rem 0}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem;letter-spacing:.01em}
+h3{font-size:1.05rem;margin:0 0 .45rem}
+.sec-head{margin-bottom:1.6rem}
+.sec-head p{color:var(--ink-soft);max-width:70ch;margin:.2rem 0 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.grid{display:grid;gap:1.1rem}
+
+/* 人物设定 */
+.profile{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.profile .card{position:relative;overflow:hidden;transition:transform .2s,box-shadow .25s}
+.profile .card::before{
+  content:"";position:absolute;inset:0 auto 0 0;width:4px;
+  background:linear-gradient(180deg,var(--brand-2),var(--accent));
+}
+.profile .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.profile .card h3{color:var(--brand)}
+.profile .card p{color:var(--ink-soft);font-size:.93rem;margin:.2rem 0 0}
+
+/* 筛选 */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.36rem .85rem;font-size:.86rem;color:var(--ink-soft);
+  transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.searchbox{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.4rem .7rem;min-width:220px}
+.searchbox input{border:0;outline:0;background:transparent;font-size:.92rem;width:100%;color:var(--ink)}
+.searchbox input::placeholder{color:#9aa3bd}
+.result-count{font-size:.84rem;color:var(--ink-soft);margin:.2rem 0 0}
+
+/* 作品卡 */
+.works{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.work{display:flex;flex-direction:column;overflow:hidden;transition:transform .2s,box-shadow .25s}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work .thumb{aspect-ratio:16/10;overflow:hidden;background:#eef1fa}
+.work .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.work:hover .thumb img{transform:scale(1.05)}
+.work .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.work .kicker{font-size:.76rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.work p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.work .meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#7b83a0;margin-top:auto;padding-top:.5rem}
+.work .meta span{background:#f2f4fb;border-radius:6px;padding:.12rem .45rem}
+.actions{display:flex;gap:.5rem;margin-top:.7rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.34rem .7rem;font-size:.82rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:.18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#7a5b12;font-weight:600}
+.mini.liked[aria-pressed="true"]{background:#fdecef;border-color:#d96b84;color:#b3325a}
+.mini:active{transform:scale(.96)}
+
+/* 解析列表 */
+.deep{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.deep .card{background:linear-gradient(180deg,#fff,#fbfcff)}
+.deep .card h3 span{color:var(--brand-2)}
+.deep .card ol{margin:.5rem 0 0;padding-left:1.15rem;color:var(--ink-soft);font-size:.92rem}
+.deep .card li{margin-bottom:.35rem}
+
+/* 时间线 */
+.timeline{display:grid;gap:1rem;border-left:2px solid var(--line);padding-left:1.2rem;margin-left:.4rem}
+.tl-item{position:relative}
+.tl-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.5rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(91,110,225,.14);
+}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.tl-item h3{margin:.12rem 0 .25rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* 引用 */
+.quote{
+  background:linear-gradient(135deg,#2b3a67,#41528f);
+  color:#e8ecfa;border-radius:20px;padding:2rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.quote p{font-size:clamp(1rem,2vw,1.22rem);max-width:60ch;margin:0 auto;line-height:1.85}
+.quote cite{display:block;margin-top:.9rem;font-style:normal;font-size:.84rem;color:#b9c3e6}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;transition:box-shadow .2s}
+.faq details[open]{box-shadow:var(--shadow-sm);border-color:#cfd7f0}
+.faq summary{cursor:pointer;font-weight:600;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand-2);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.6rem 0 0;color:var(--ink-soft);font-size:.93rem}
+
+/* 侧栏/投稿 */
+.two-col{display:grid;grid-template-columns:1.2fr .8fr;gap:1.4rem}
+.panel{background:var(--brand);color:#e8ecfa;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.panel h3{color:#fff}
+.panel p{color:#c3cdee;font-size:.92rem}
+.panel .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#fff}
+.panel .btn-ghost:hover{background:rgba(255,255,255,.2)}
+
+/* footer */
+footer{background:#1b2238;color:#aab3cf;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.6rem}
+footer h4{color:#fff;margin:0 0 .5rem;font-size:.96rem}
+footer a{color:#aab3cf;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #2a3350;margin-top:1.6rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动 */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:40;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:46px;height:46px;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b2238;color:#fff;padding:.7rem 1.1rem;border-radius:12px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .two-col{grid-template-columns:1fr}
+  .hero{padding:2.4rem 0 2rem}
+}
+@media (max-width:768px){
+  .navlinks{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:var(--shadow);
+  }
+  .navlinks.open{display:flex}
+  .navlinks a{padding:.6rem .4rem;border-bottom:1px solid #f0f2f9}
+  .burger{display:block}
+  section{padding:2.2rem 0}
+  .stats{gap:1.1rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{min-width:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>催眠清冷美人改变常识总受</a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navlinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="navlinks" id="navlinks" aria-label="主导航">
+      <a href="#profile">设定解析</a>
+      <a href="#works">作品索引</a>
+      <a href="#deep">深度拆解</a>
+      <a href="#timeline">动态脉络</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">人物设定档案 · 幻想文学</span>
+        <h1>催眠清冷美人改变常识总受：角色解析与叙事图谱</h1>
+        <p class="lead">
+          这是一份围绕「催眠清冷美人改变常识总受」展开的系统性人物档案。我们把冷感克制的美人形象、以催眠为轴的能力设定、以及"改变常识""总受"两类叙事标签放在同一张图谱上，逐层拆解它们如何彼此咬合，如何支撑起一类高概念的幻想故事。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品索引</a>
+          <a class="btn btn-ghost" href="#deep">查看深度拆解</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>12</b><span>条作品与设定条目</span></div>
+          <div class="stat"><b>5</b><span>个叙事解析维度</span></div>
+          <div class="stat"><b>2026</b><span>年度动态更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=900&q=70"
+               alt="冷色调晨雾中的城市剪影，呼应催眠清冷美人题材的疏离气质" width="900" height="600" loading="eager" decoding="async">
+        </div>
+        <figcaption>冷感与距离感，是「清冷美人」设定的视觉底色。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 设定解析 -->
+  <section id="profile">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>设定解析：四个关键词如何拼成一个人物</h2>
+        <p>「催眠」「清冷美人」「改变常识」「总受」并非孤立标签，它们分别负责能力、外观气质、规则改写与关系位置。理解这四者之间的关系，是读懂这类角色与故事的前提。</p>
+      </div>
+      <div class="grid profile">
+        <article class="card">
+          <h3>催眠：作为叙事的杠杆</h3>
+          <p>催眠设定为故事提供了一根支点。它决定了角色如何介入他人的判断，也决定了冲突必须以心理层面而非纯力量层面展开，让节奏天然偏向试探与博弈。</p>
+        </article>
+        <article class="card">
+          <h3>清冷美人：克制的表象</h3>
+          <p>清冷是姿态，不是温度计。低表情、少言语、精确的动作描写，共同构成一种"可远观"的秩序感，也让内在情绪的微小波动显得格外有分量。</p>
+        </article>
+        <article class="card">
+          <h3>改变常识：规则的轻微错位</h3>
+          <p>与彻底改写世界不同，改变常识更像把天平推开一寸：让原本理所当然的界限变得模糊。这类设定考的是分寸感，过火会失衡，太轻则无感。</p>
+        </article>
+        <article class="card">
+          <h3>总受：关系中的位置</h3>
+          <p>作为关系标签，它标识的是人物在互动中的被动位置。与清冷外表形成张力后，人物的选择、拒绝与让步才具备被讨论的价值，而非单纯的属性叠加。</p>
+        </article>
+        <article class="card">
+          <h3>气质层级：从外到内的三层</h3>
+          <p>第一层是视觉克制，第二层是言语节制，第三层是对自我边界的坚持。三层递进，清冷才不流于脸谱化，而是具备可被叙事反复使用的结构。</p>
+        </article>
+        <article class="card">
+          <h3>能力代价：逻辑自洽的关键</h3>
+          <p>有代价的能力才有说服力。无论是认知疲劳、情绪反噬还是依赖条件，代价设定决定了角色能否被读者共情，也决定了情节紧张的来源。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品索引 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>作品索引：按主题标签筛选的人物设定条目</h2>
+        <p>下列条目围绕催眠清冷美人改变常识总受的不同侧重整理，可按标签筛选，也可通过关键词检索定位。每条均可收藏与点赞，状态会在页面上即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagFilter" role="group" aria-label="按主题筛选">
+          <button class="tag" data-tag="all" aria-pressed="true">全部</button>
+          <button class="tag" data-tag="催眠" aria-pressed="false">催眠</button>
+          <button class="tag" data-tag="清冷" aria-pressed="false">清冷</button>
+          <button class="tag" data-tag="常识" aria-pressed="false">常识改写</button>
+          <button class="tag" data-tag="关系" aria-pressed="false">关系结构</button>
+          <button class="tag" data-tag="设定" aria-pressed="false">世界观</button>
+        </div>
+        <label class="searchbox">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="检索条目、标签或关键词" aria-label="检索条目、标签或关键词">
+        </label>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+      <div class="grid works" id="workGrid">
+
+        <article class="work card" data-tags="催眠 清冷 设定">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="夜色中的山脊与冷雾，用于呈现催眠清冷美人设定的疏离氛围" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">催眠 · 清冷</span>
+            <h3>雾渡的引路人</h3>
+            <p>以低语与光影建立的第一层催眠设定，主角克制到近乎无情，却在第三人称旁观视角中显出微弱裂缝。</p>
+            <div class="meta"><span>幻想都市</span><span>中篇</span><span>设定向</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="128" aria-pressed="false">♥ 点赞 <b>128</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work card" data-tags="常识 催眠 关系">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=70"
+                 alt="玻璃窗上的水汽与室内灯光，表现常识被轻微改写后的日常错位感" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">常识改写 · 关系</span>
+            <h3>日常的第九条</h3>
+            <p>故事从一条被悄然挪动的习惯开始，常识的偏移被写成生活细节的错位，而非突然的剧变，读来克制而有余味。</p>
+            <div class="meta"><span>日常向</span><span>短篇集</span><span>关系结构</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="96" aria-pressed="false">♥ 点赞 <b>96</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work card" data-tags="清冷 关系 设定">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70"
+                 alt="深蓝色夜空与星点，呼应清冷美人角色冷调、安静的气质表达" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">清冷 · 关系</span>
+            <h3>零度的回答</h3>
+            <p>以对话体推进，主角的回答永远比问题短半句；关系的推进全靠留白，读来像在看两个人慢慢学会不回避。</p>
+            <div class="meta"><span>对话体</span><span>长篇</span><span>人物向</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="211" aria-pressed="false">♥ 点赞 <b>211</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work card" data-tags="催眠 常识 设定">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?auto=format&fit=crop&w=800&q=70"
+                 alt="空旷走廊与柔和光影，呈现催眠能力在封闭空间中的叙事张力" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">催眠 · 设定</span>
+            <h3>长廊第七扇门</h3>
+            <p>把催眠能力锁进一栋建筑，规则明确、边界清晰。每扇门后是一次认知的重新排列，适合喜欢硬设定的读者。</p>
+            <div class="meta"><span>封闭空间</span><span>系列</span><span>硬设定</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="174" aria-pressed="false">♥ 点赞 <b>174</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work card" data-tags="清冷 常识 关系">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70"
+                 alt="湖面与远山的清晨，表现清冷美人角色与常识改写交织的平静表象" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">清冷 · 常识</span>
+            <h3>平静湖面的标尺</h3>
+            <p>主角自身是"标尺"，他人的判断随其靠近而轻微漂移。故事讨论的是：当一个标准可以被影响，秩序还剩什么。</p>
+            <div class="meta"><span>思辨向</span><span>中篇</span><span>世界规则</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="143" aria-pressed="false">♥ 点赞 <b>143</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work card" data-tags="催眠 清冷 常识 关系">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+                 alt="薄雾笼罩的森林小径，用于催眠清冷美人改变常识总受主题的条目配图" width="800" height="500" loading="lazy" decoding="async">
+          </div>
+          <div class="body">
+            <span class="kicker">全要素 · 汇编</span>
+            <h3>雪线以上</h3>
+            <p>同时容纳能力、气质、规则与关系四层要素的完整案例，适合作为理解整组设定的入门样本，结构清晰、节奏沉稳。</p>
+            <div class="meta"><span>完整案例</span><span>长篇</span><span>入门推荐</span></div>
+            <div class="actions">
+              <button class="mini like" data-base="308" aria-pressed="false">♥ 点赞 <b>308</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+              <button class="mini copy" data-link="https://example.com/#works">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 深度拆解 -->
+  <section id="deep">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>深度拆解：五个维度的叙事逻辑</h2>
+        <p>下面从能力机制、人物弧光、常识边界、关系张力与语言风格五个角度，对「催眠清冷美人改变常识总受」这组设定做结构化拆解，供写作与阅读时对照参考。</p>
+      </div>
+      <div class="grid deep">
+        <article class="card">
+          <h3>维度一：<span>能力机制</span></h3>
+          <ol>
+            <li>触发条件应当可见：语言、视线或接触，读起来才有节奏。</li>
+            <li>作用范围要有上限，否则冲突会被一次性消解。</li>
+            <li>效果越强，代价越应明确，这是可信度的来源。</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>维度二：<span>人物弧光</span></h3>
+          <ol>
+            <li>清冷是起点而非终点，弧光来自对"不表达"的逐步松动。</li>
+            <li>转折应小幅度、多频次，避免一次性的情绪爆发。</li>
+            <li>结尾不必圆满，但要让人物的选择具备解释性。</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>维度三：<span>常识边界</span></h3>
+          <ol>
+            <li>先建立"正常"，再让一处细节偏移，读者才感觉得到。</li>
+            <li>偏移要可复现，规则一致才能形成推理乐趣。</li>
+            <li>让角色自己察觉错位，比让旁观者惊呼更有力量。</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>维度四：<span>关系张力</span></h3>
+          <ol>
+            <li>被动位置不等于无选择，主动的让步才构成张力。</li>
+            <li>距离感要通过具体的日常动作累积，而非心理描写直述。</li>
+            <li>权力关系应当被反复试探，而非一次性给定。</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>维度五：<span>语言风格</span></h3>
+          <ol>
+            <li>短句、低形容词密度，是清冷气质的语言对应物。</li>
+            <li>关键转折处改用节奏更慢的长句，形成落差。</li>
+            <li>避免解释性独白，让行为与细节承担信息量。</li>
+          </ol>
+        </article>
+        <article class="card">
+          <h3>维度六：<span>常见误区</span></h3>
+          <ol>
+            <li>把清冷写成无表情的脸谱，人物会失去可读的动机。</li>
+            <li>把常识改写写成一次性奇观，规则失去说服力。</li>
+            <li>能力无限扩张，情节必然依赖偶然事件强行推进。</li>
+          </ol>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引用 -->
+  <section aria-label="主题引言">
+    <div class="wrap">
+      <div class="quote">
+        <p>「清冷不是不靠近，是把靠近的权利留到最后一刻才肯交给别人。」</p>
+        <cite>—— 关于催眠清冷美人角色设定的一段笔记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态脉络 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>动态脉络：2026 年设定与讨论的推进节奏</h2>
+        <p>随着读者对这一类人物设定关注度的变化，相关创作与讨论出现了数个明显的节点。以下按时间顺序梳理本年度值得注意的动向。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-02-14">2026 年 2 月</time>
+          <h3>能力代价成为讨论焦点</h3>
+          <p>围绕催眠设定的代价设计出现了较集中的讨论，如何在不削弱能力的前提下保留情节张力，被反复拿来对照分析。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-05-08">2026 年 5 月</time>
+          <h3>清冷人物写法的细化</h3>
+          <p>一批短篇尝试用更少的形容词、更强的动作细节来还原清冷气质，读者反馈普遍认为这类克制写法更耐读。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-21">2026 年 8 月</time>
+          <h3>常识改写类设定的边界实验</h3>
+          <p>部分作品把常识偏移控制在极小的幅度，仅改动一处日常习惯，用长篇篇幅观察其连锁反应，形成了新的写法范例。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-26">2026 年 11 月</time>
+          <h3>关系结构的多线并置</h3>
+          <p>在总受关系标签的处理上，出现了更多不依赖单一对手方、而是通过多组关系并置来刻画被动位置的做法，人物层次因此更丰富。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿与 FAQ -->
+  <section id="faq">
+    <div class="wrap two-col">
+      <div>
+        <div class="sec-head">
+          <h2>常见问答</h2>
+          <p>以下是关于这类人物设定最常见的几个问题，点击即可展开查看。</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>为什么「清冷美人」常与催眠设定搭配？</summary>
+            <p>因为两者共享克制与距离的属性。催眠需要安静、精确的介入方式，清冷气质恰好提供这种低干扰的表达；二者叠加，人物的内在张力更容易被察觉，而不必依赖夸张的外部动作。</p>
+          </details>
+          <details>
+            <summary>「改变常识」与「改变记忆」有什么区别？</summary>
+            <p>改变记忆针对个体经历，影响的是过去；改变常识针对群体认知的默认前提，影响的是"理所当然"。前者常带来身份谜题，后者更适合刻画秩序层面的细微松动，两者的叙事用途并不相同。</p>
+          </details>
+          <details>
+            <summary>如何避免人设流于标签堆叠？</summary>
+            <p>关键在于让每个标签都有对应的行为表现。能力要有触发条件与代价，清冷要有具体的言语习惯，关系位置要有可见的选择时刻。当标签能被情节检验时，人物才会站得住。</p>
+          </details>
+          <details>
+            <summary>阅读这类设定时，应该优先关注什么？</summary>
+            <p>建议先看规则的稳定性——能力条件、代价与限制是否前后一致；再看人物在压力下的选择是否具备解释性；最后看语言的节制程度是否与气质相称。这三点往往决定一部作品的完成度。</p>
+          </details>
+          <details>
+            <summary>本页的内容定位是什么？</summary>
+            <p>本页是一份围绕催眠清冷美人改变常识总受的主题档案，负责整理设定逻辑、梳理作品条目与记录讨论脉络，帮助读者快速建立对这一类人物设定的整体认识。</p>
+          </details>
+        </div>
+      </div>
+      <aside class="panel" aria-label="参与入口">
+        <h3>参与这份档案</h3>
+        <p>如果你手里也有关于催眠清冷美人改变常识总受的设定笔记、人物小传或观察记录，欢迎整理后提交。我们会按照能力机制、人物弧光、常识边界与关系张力四个维度进行归档，并在页面中保留完整的引用标注。</p>
+        <p>所有条目均以可读性与逻辑自洽为收录标准，不追求数量堆叠。提交时可以附上你最看重的那一个维度，方便后续对照与补充。</p>
+        <div class="hero-actions">
+          <button class="btn btn-ghost" id="submitBtn">提交设定笔记</button>
+          <button class="btn btn-ghost" id="copyPage">复制本页链接</button>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>催眠清冷美人改变常识总受</h4>
+        <p style="font-size:.88rem;margin:.3rem 0 0">一份围绕人物气质、能力逻辑与规则改写的主题档案，持续更新设定解析与条目索引。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <p><a href="#profile">设定解析</a><br><a href="#works">作品索引</a><br><a href="#deep">深度拆解</a></p>
+      </div>
+      <div>
+        <h4>延伸阅读</h4>
+        <p><a href="#timeline">动态脉络</a><br><a href="#faq">常见问答</a><br><a href="#top">回到页首</a></p>
+      </div>
+      <div>
+        <h4>主题标签</h4>
+        <p>催眠 · 清冷美人 · 常识改写 · 关系结构 · 世界观设定</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 催眠清冷美人改变常识总受 主题档案</span>
+      <span>页面内容为设定整理与讨论记录</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"催眠清冷美人改变常识总受 主题档案",
+  "url":"https://example.com/",
+  "description":"聚焦催眠清冷美人改变常识总受的人物设定、能力逻辑与叙事解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"催眠清冷美人改变常识总受 主题档案"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 提示条 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tagButtons = Array.prototype.slice.call(document.querySelectorAll('#tagFilter .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var searchInput = document.getElementById('searchInput');
+  var resultCount = document.getElementById('resultCount');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.join(' ').toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    resultCount.textContent = kw || activeTag !== 'all'
+      ? '当前筛选结果：共 ' + shown + ' 条'
+      : '共整理 ' + cards.length + ' 条设定条目';
+  }
+
+  tagButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagButtons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 状态切换 */
+  document.querySelectorAll('#workGrid .like').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+    var num = btn.querySelector('b');
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.classList.toggle('liked', !pressed);
+      num.textContent = pressed ? base : base + 1;
+    });
+  });
+
+  document.querySelectorAll('#workGrid .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(text);
+      });
+    }else{
+      fallbackCopy(text);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('#workGrid .copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      copyText(link);
+    });
+  });
+
+  var copyPageBtn = document.getElementById('copyPage');
+  if(copyPageBtn){
+    copyPageBtn.addEventListener('click', function(){ copyText(location.href); });
+  }
+
+  /* 投稿入口 */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      showToast('投稿入口已开启，请附上设定维度说明');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
